@@ -106,7 +106,6 @@
 ###
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=1heykal&theme=dracula&hide_border=true&area=true" alt="activity graph" />
 </div>
 
 ###
