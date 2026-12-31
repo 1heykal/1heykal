@@ -112,7 +112,6 @@
 ###
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=1heykal&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" alt="profile views" />
 </div>
 
 ###
