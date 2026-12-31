@@ -19,12 +19,6 @@
   <a href="mailto:oneheykal@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
-  <a href="https://x.com/1Heykal" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=X&logo=x&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="x logo"  />
-  </a>
-  <a href="https://letterboxd.com/1heykal" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Letterboxd&logo=letterboxd&label=&color=00E054&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="letterboxd logo"  />
-  </a>
 </div>
 
 ###
