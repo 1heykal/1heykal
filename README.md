@@ -1,59 +1,66 @@
-<div align="center">
 
-# HEYKAL
 
-### full-stack developer · TypeScript × .NET
 
-*I build systems, then I ask what's underneath them.*
+<h1 align="center">hey there 👋</h1>
 
-[LinkedIn](https://www.linkedin.com/in/1heykal) · [X](https://x.com/1Heykal) · [Letterboxd](https://letterboxd.com/1heykal)
+###
 
-</div>
+<h3 align="left">👩‍💻  About Me</h3>
 
----
+###
 
-## what I do
+<h4 align="left">I'm Osama Heykal from Egypt<br><br>- 🔭 I’m working as Full-Stack developer<br>- 📚 I'm currently learning .NET Core Stack and Angular.<br>- ⚡ In my free time I like to read books and write novels.</h4>
 
-I ship full-stack products end to end — **NestJS / Next.js / React** on one side,
-**ASP.NET Core / Angular** on the other, **PostgreSQL / SQL Server** underneath.
-The parts I care about most are the unglamorous ones: ledgers that don't lose money,
-outboxes that don't lose messages, consumers that can safely see the same event twice.
+###
 
-- **CoolEdu** — a tutoring marketplace I built solo and shipped to production:
-  bilingual, credit ledger with optimistic locking, the whole thing.
-- **EVA Pharma** — software engineer intern; hunted an EF Core cartesian explosion
-  that was strangling the APIs and fixed it properly.
-
-## selected work
-
-| project | what it is |
-|---|---|
-| [**hush**](https://github.com/1heykal/hush) | Android focus timer + app blocker + sleep tracker. Local-only, no account, no internet permission. Built from my own daily use. |
-| [**PATH**](https://github.com/1heykal/PATH) | Team task platform — org-scoped workspaces, JWT auth with refresh rotation, RBAC. |
-| [**ledger**](https://github.com/1heykal/ledger) | Double-entry ledger core with transactional outbox. The settlement layer I keep building on. |
-| [**Pencil**](https://github.com/1heykal/Pencil) | Blogging platform, ASP.NET Core + Angular, Clean Architecture + CQRS. |
-| [**Mirror**](https://github.com/1heykal/Mirror) | Notes that talk back — a personal knowledge companion. |
-
-## the toolbox
-
-`TypeScript` `C#` `NestJS` `Next.js` `React` `ASP.NET Core` `Angular`
-`PostgreSQL` `SQL Server` `Prisma` `EF Core` `RabbitMQ` `Docker` `Kotlin`
-
-## right now
-
-Reading my way down a layer: *Designing Data-Intensive Applications* and
-*Fundamentals of Software Architecture*, one trade-off at a time.
-Timed LeetCode mediums. Building small Android apps I actually use.
-
-Off-screen: films, and reviews of them on
-[Letterboxd](https://letterboxd.com/1heykal). Quiet literary fiction over everything —
-*Stoner* rewired something in me.
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=1heykal&layout=compact&langs_count=6&hide_border=true&theme=transparent" alt="Most used languages" />
-
-*Being brainrot is better than being rage baited.*
-— Heykal wisdom, chapter one
-
+  <a href="https://www.linkedin.com/in/1heykal" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  </a>
+  <a href="oneheykal@gmail.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
+  </a>
 </div>
+
+###
+
+<h3 align="left">🛠 Language and tools</h3>
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="40" alt="dotnetcore logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/angular/DD0031" height="40" alt="angularjs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+</div>
+
+###
+
+<h3 align="left">🔥   My Stats :</h3>
+
+###
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=1heykal&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+</div>
+
+###
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=1heykal&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+</div>
+
+###
