@@ -1,45 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Tech stack">
-<defs>
-<pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#16130F" opacity="0.14"/></pattern>
-<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
-</defs>
-<rect width="1200" height="330" fill="#F2E9D8"/>
-
-<text x="36" y="66" font-family="'Arial Black',Arial,Helvetica,sans-serif" font-size="44" fill="#16130F">TECH STACK</text>
-<line x1="340" y1="52" x2="1164" y2="52" stroke="#16130F" stroke-width="2"/>
-<text x="36" y="112" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="24" fill="#16130F">What I reach for, day to day.</text>
-
-<rect x="36" y="160" width="46" height="38" fill="#16130F"/>
-<text x="59" y="186" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#F2E9D8">C#</text>
-<text x="102" y="187" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#16130F">C#</text>
-
-<rect x="326" y="160" width="46" height="38" fill="#16130F"/>
-<text x="349" y="186" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#F2E9D8">TS</text>
-<text x="392" y="187" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#16130F">TypeScript</text>
-
-<rect x="616" y="160" width="46" height="38" fill="#16130F"/>
-<text x="639" y="186" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#F2E9D8">K</text>
-<text x="682" y="187" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#16130F">Kotlin</text>
-
-<rect x="906" y="160" width="46" height="38" fill="#16130F"/>
-<text x="929" y="186" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#F2E9D8">.NET</text>
-<text x="972" y="187" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#16130F">.NET</text>
-
-<rect x="36" y="244" width="46" height="38" fill="#16130F"/>
-<text x="59" y="270" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#F2E9D8">A</text>
-<text x="102" y="271" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#16130F">Angular</text>
-
-<rect x="326" y="244" width="46" height="38" fill="#16130F"/>
-<text x="349" y="270" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#F2E9D8">R</text>
-<text x="392" y="271" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#16130F">React</text>
-
-<rect x="616" y="244" width="46" height="38" fill="#16130F"/>
-<text x="639" y="270" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#F2E9D8">PG</text>
-<text x="682" y="271" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#16130F">PostgreSQL</text>
-
-<rect x="906" y="244" width="46" height="38" fill="#16130F"/>
-<text x="929" y="270" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#F2E9D8">D</text>
-<text x="972" y="271" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#16130F">Docker</text>
-
-<rect width="1200" height="330" filter="url(#grain)" opacity="0.05"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#F2E9D8" opacity="0.07"/></pattern>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0.95 0 0 0 0 0.91 0 0 0 0 0.85 0 0 0 0.05 0"/></filter></defs>
+<rect width="1200" height="300" fill="#14110D"/><rect width="1200" height="300" fill="url(#dots)"/><text x="36" y="58" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#F2E9D8" text-anchor="start" >TECH STACK</text><line x1="330" y1="44" x2="1164" y2="44" stroke="#F2E9D8" stroke-width="2"/><rect x="36" y="92" width="264" height="68" fill="#1D1913" stroke="#F2E9D8" stroke-width="1.5"/><rect x="36" y="92" width="8" height="68" fill="#E03A26"/><text x="64" y="136" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#F2E9D8" text-anchor="start" >C#</text><rect x="324" y="92" width="264" height="68" fill="#1D1913" stroke="#F2E9D8" stroke-width="1.5"/><rect x="324" y="92" width="8" height="68" fill="#E03A26"/><text x="352" y="136" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#F2E9D8" text-anchor="start" >TypeScript</text><rect x="612" y="92" width="264" height="68" fill="#1D1913" stroke="#F2E9D8" stroke-width="1.5"/><rect x="612" y="92" width="8" height="68" fill="#E03A26"/><text x="640" y="136" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#F2E9D8" text-anchor="start" >Kotlin</text><rect x="900" y="92" width="264" height="68" fill="#1D1913" stroke="#F2E9D8" stroke-width="1.5"/><rect x="900" y="92" width="8" height="68" fill="#E03A26"/><text x="928" y="136" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#F2E9D8" text-anchor="start" >.NET</text><rect x="36" y="180" width="264" height="68" fill="#1D1913" stroke="#F2E9D8" stroke-width="1.5"/><rect x="36" y="180" width="8" height="68" fill="#E03A26"/><text x="64" y="224" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#F2E9D8" text-anchor="start" >Angular</text><rect x="324" y="180" width="264" height="68" fill="#1D1913" stroke="#F2E9D8" stroke-width="1.5"/><rect x="324" y="180" width="8" height="68" fill="#E03A26"/><text x="352" y="224" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#F2E9D8" text-anchor="start" >React</text><rect x="612" y="180" width="264" height="68" fill="#1D1913" stroke="#F2E9D8" stroke-width="1.5"/><rect x="612" y="180" width="8" height="68" fill="#E03A26"/><text x="640" y="224" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#F2E9D8" text-anchor="start" >PostgreSQL</text><rect x="900" y="180" width="264" height="68" fill="#1D1913" stroke="#F2E9D8" stroke-width="1.5"/><rect x="900" y="180" width="8" height="68" fill="#E03A26"/><text x="928" y="224" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#F2E9D8" text-anchor="start" >Docker</text></svg>
