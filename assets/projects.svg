@@ -1,22 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-<rect width="1200" height="300" fill="#171717"/>
-<g font-family="Arial, Helvetica, sans-serif">
- <g transform="translate(34 30)">
-  <rect width="350" height="240" fill="#b52d27"/>
-  <text x="22" y="55" fill="#eee8dc" font-size="18" font-weight="700" letter-spacing="3">01 / ANDROID</text>
-  <text x="22" y="145" fill="#eee8dc" font-size="72" font-weight="900">HUSH</text>
-  <text x="22" y="204" fill="#171717" font-size="17" font-weight="700">FOCUS, WITHOUT THE NOISE.</text>
- </g>
- <g transform="translate(425 30)">
-  <rect width="350" height="240" fill="#eee8dc"/>
-  <text x="22" y="55" fill="#b52d27" font-size="18" font-weight="700" letter-spacing="3">02 / BACKEND</text>
-  <text x="22" y="145" fill="#171717" font-size="72" font-weight="900">LEDGER</text>
-  <text x="22" y="204" fill="#171717" font-size="17" font-weight="700">RELIABLE MONEY MOVEMENT.</text>
- </g>
- <g transform="translate(816 30)">
-  <rect width="350" height="240" fill="#d4c9b7"/>
-  <text x="22" y="55" fill="#b52d27" font-size="18" font-weight="700" letter-spacing="3">03 / FULL STACK</text>
-  <text x="22" y="145" fill="#171717" font-size="72" font-weight="900">PATH</text>
-  <text x="22" y="204" fill="#171717" font-size="17" font-weight="700">WORK THAT MOVES FORWARD.</text>
- </g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Selected work: Hush, Ledger, PATH">
+<defs><pattern id="g2" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.7" fill="#141210" opacity="0.14"/></pattern>
+<pattern id="ht2" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.5" fill="#D9381E"/></pattern></defs>
+<rect width="1200" height="400" fill="#F2EAD9"/><rect width="1200" height="400" fill="url(#g2)"/>
+<rect x="0" y="0" width="1200" height="10" fill="#D9381E"/>
+<text x="36" y="62" font-family="'Courier New', Courier, monospace" font-size="16" font-weight="bold" letter-spacing="4" fill="#D9381E">SELECTED WORK</text>
+<text x="1164" y="62" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="16" letter-spacing="3" fill="#1C1A17">THREE THINGS, MADE PROPERLY</text>
+<rect x="36" y="80" width="1128" height="4" fill="#141210"/>
+<text x="36" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="104" fill="none" stroke="#D9381E" stroke-width="2.5">01</text>
+<text x="154" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="58" letter-spacing="-1" fill="#141210" textLength="228" lengthAdjust="spacingAndGlyphs">HUSH</text>
+<rect x="36" y="216" width="64" height="8" fill="#D9381E"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1C1A17"><text x="36" y="258">Local-first Android focus</text><text x="36" y="286">companion. No account,</text><text x="36" y="314">no ads, no internet.</text></g>
+<text x="36" y="356" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" letter-spacing="2" fill="#141210">KOTLIN · COMPOSE</text><rect x="396" y="104" width="2" height="262" fill="#141210" opacity="0.35"/>
+<text x="420" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="104" fill="none" stroke="#D9381E" stroke-width="2.5">02</text>
+<text x="538" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="58" letter-spacing="-1" fill="#141210" textLength="228" lengthAdjust="spacingAndGlyphs">LEDGER</text>
+<rect x="420" y="216" width="64" height="8" fill="#D9381E"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1C1A17"><text x="420" y="258">.NET ledger: outbox,</text><text x="420" y="286">idempotency, concurrency,</text><text x="420" y="314">reliable events.</text></g>
+<text x="420" y="356" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" letter-spacing="2" fill="#141210">C# · POSTGRES · RABBITMQ</text><rect x="780" y="104" width="2" height="262" fill="#141210" opacity="0.35"/>
+<text x="804" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="104" fill="none" stroke="#D9381E" stroke-width="2.5">03</text>
+<text x="922" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="58" letter-spacing="-1" fill="#141210" textLength="228" lengthAdjust="spacingAndGlyphs">PATH</text>
+<rect x="804" y="216" width="64" height="8" fill="#D9381E"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1C1A17"><text x="804" y="258">Team task platform,</text><text x="804" y="286">org-scoped workspaces,</text><text x="804" y="314">auth + role-based access.</text></g>
+<text x="804" y="356" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" letter-spacing="2" fill="#141210">ASP.NET CORE · ANGULAR</text><rect x="1050" y="330" width="114" height="56" fill="url(#ht2)" opacity="0.55"/></svg>
