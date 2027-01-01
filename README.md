@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Osama Heykal — software engineer" width="100%"/>
+<img src="assets/hero.svg" alt="Osama Heykal — Full-Stack Developer, Cairo, Egypt" width="100%"/>
 
 </div>
 
@@ -14,43 +14,37 @@ Most recently, I've been building with **NestJS, React, ASP.NET Core, PostgreSQL
 
 ---
 
-## SELECTED WORK
-
-<img src="assets/projects.svg" alt="Selected projects: Hush, Ledger, and PATH" width="100%"/>
+<img src="assets/projects.svg" alt="Selected work: Hush, Ledger, and PATH" width="100%"/>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-**01 — Hush**
+**01 — [Hush](https://github.com/1heykal/hush)**
 
 A local-first Android companion for focus sessions, app blocking, sleep tracking, and daily reading. No account, ads, analytics, or internet permission.
 
 `Kotlin` `Jetpack Compose`
 
-[View project →](https://github.com/1heykal/hush)
-
 </td>
 <td width="33%" valign="top">
 
-**02 — Ledger**
+**02 — [Ledger](https://github.com/1heykal/ledger)**
 
 A .NET ledger exploring reliable asynchronous processing: transactional outbox, idempotency, concurrency control, retries, and dead-letter queues.
 
 `C#` `PostgreSQL` `RabbitMQ`
 
-[View project →](https://github.com/1heykal/ledger)
-
 </td>
 <td width="33%" valign="top">
 
-**03 — PATH**
+**03 — [PATH](https://github.com/1heykal/PATH)**
 
 A full-stack team task platform with organization-scoped workspaces, authentication, role-based access, and automated tests.
 
 `ASP.NET Core` `Angular` `PostgreSQL`
 
-[Live demo →](https://1path.vercel.app) · [Source →](https://github.com/1heykal/PATH)
+[Live demo →](https://1path.vercel.app)
 
 </td>
 </tr>
@@ -70,7 +64,7 @@ A full-stack team task platform with organization-scoped workspaces, authenticat
 
 ## NOTES FROM THE WORKBENCH
 
-I enjoy the parts of software that are easy to overlook until they fail: transaction boundaries, idempotent consumers, concurrency, queues, data modelling, and the trade-offs behind an architecture.
+I enjoy the parts of software that are easy to overlook until they fail: transaction boundaries, idempotent consumers, concurrency, queues, data modelling, and the trade-offs behind an architecture. Lately that means reading my way through distributed systems and software architecture, one chapter and one argument at a time.
 
 Away from the editor: books, films, and the occasional attempt to keep a reading habit alive.
 
