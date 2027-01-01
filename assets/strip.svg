@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+<rect width="1200" height="360" fill="#F1E8D5"/>
+<text x="24" y="50" font-family="Arial Black,Arial" font-size="34" font-weight="900" fill="#141210">TECH STACK</text>
+<line x1="260" y1="40" x2="430" y2="40" stroke="#141210" stroke-width="2"/>
+<text x="24" y="105" font-family="Georgia,serif" font-size="24" fill="#141210">C#　·　TypeScript</text>
+<text x="24" y="150" font-family="Georgia,serif" font-size="24" fill="#141210">Kotlin　·　.NET</text>
+<text x="24" y="195" font-family="Georgia,serif" font-size="24" fill="#141210">Angular　·　React</text>
+<text x="24" y="240" font-family="Georgia,serif" font-size="24" fill="#141210">PostgreSQL　·　Docker</text>
+<rect x="460" y="70" width="330" height="200" fill="#C1271B"/>
+<polygon points="460,270 560,180 640,230 720,160 790,270" fill="#141210"/>
+<circle cx="625" cy="150" r="34" fill="#141210"/><rect x="618" y="95" width="14" height="70" fill="#141210"/>
+<text x="830" y="50" font-family="Arial Black,Arial" font-size="34" font-weight="900" fill="#141210">BEYOND CODE</text>
+<text x="825" y="95" font-family="Georgia,serif" font-size="18" fill="#141210">Films, books, poetry, and</text>
+<text x="825" y="125" font-family="Georgia,serif" font-size="18" fill="#141210">the beauty of ordinary</text>
+<text x="825" y="155" font-family="Georgia,serif" font-size="18" fill="#141210">things. Stories, long walks,</text>
+<text x="825" y="185" font-family="Georgia,serif" font-size="18" fill="#141210">and a well-made film.</text>
+<line x1="1045" y1="70" x2="1045" y2="230" stroke="#141210"/>
+<text x="1065" y="95" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#141210">Paterson</text>
+<text x="1065" y="125" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#141210">Perfect Days</text>
+<text x="1065" y="155" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#141210">Eternal Sunshine</text>
+<text x="1065" y="185" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#141210">Drive My Car</text>
+<text x="1065" y="215" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#141210">The Apartment</text>
+<line x1="24" y1="305" x2="1176" y2="305" stroke="#141210" stroke-width="2"/>
+<rect x="24" y="318" width="5" height="28" fill="#141210"/><rect x="31" y="318" width="3" height="28" fill="#141210"/><rect x="38" y="318" width="3" height="28" fill="#141210"/><rect x="45" y="318" width="5" height="28" fill="#141210"/><rect x="52" y="318" width="3" height="28" fill="#141210"/><rect x="59" y="318" width="3" height="28" fill="#141210"/><rect x="66" y="318" width="5" height="28" fill="#141210"/><rect x="73" y="318" width="3" height="28" fill="#141210"/><rect x="80" y="318" width="3" height="28" fill="#141210"/><rect x="87" y="318" width="5" height="28" fill="#141210"/><rect x="94" y="318" width="3" height="28" fill="#141210"/><rect x="101" y="318" width="3" height="28" fill="#141210"/><rect x="108" y="318" width="5" height="28" fill="#141210"/><rect x="115" y="318" width="3" height="28" fill="#141210"/><rect x="122" y="318" width="3" height="28" fill="#141210"/><rect x="129" y="318" width="5" height="28" fill="#141210"/><rect x="136" y="318" width="3" height="28" fill="#141210"/><rect x="143" y="318" width="3" height="28" fill="#141210"/><rect x="150" y="318" width="5" height="28" fill="#141210"/><rect x="157" y="318" width="3" height="28" fill="#141210"/><rect x="164" y="318" width="3" height="28" fill="#141210"/><rect x="171" y="318" width="5" height="28" fill="#141210"/>
+<text x="240" y="340" font-family="Arial" font-size="17" letter-spacing="4" fill="#141210">STAY CURIOUS.</text>
+<text x="1020" y="342" font-family="Georgia,serif" font-size="24" fill="#141210">أهلًا وسهلًا ✦</text>
+</svg>
