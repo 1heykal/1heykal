@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#171717"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <g transform="translate(34 30)">
+  <rect width="350" height="240" fill="#b52d27"/>
+  <text x="22" y="55" fill="#eee8dc" font-size="18" font-weight="700" letter-spacing="3">01 / ANDROID</text>
+  <text x="22" y="145" fill="#eee8dc" font-size="72" font-weight="900">HUSH</text>
+  <text x="22" y="204" fill="#171717" font-size="17" font-weight="700">FOCUS, WITHOUT THE NOISE.</text>
+ </g>
+ <g transform="translate(425 30)">
+  <rect width="350" height="240" fill="#eee8dc"/>
+  <text x="22" y="55" fill="#b52d27" font-size="18" font-weight="700" letter-spacing="3">02 / BACKEND</text>
+  <text x="22" y="145" fill="#171717" font-size="72" font-weight="900">LEDGER</text>
+  <text x="22" y="204" fill="#171717" font-size="17" font-weight="700">RELIABLE MONEY MOVEMENT.</text>
+ </g>
+ <g transform="translate(816 30)">
+  <rect width="350" height="240" fill="#d4c9b7"/>
+  <text x="22" y="55" fill="#b52d27" font-size="18" font-weight="700" letter-spacing="3">03 / FULL STACK</text>
+  <text x="22" y="145" fill="#171717" font-size="72" font-weight="900">PATH</text>
+  <text x="22" y="204" fill="#171717" font-size="17" font-weight="700">WORK THAT MOVES FORWARD.</text>
+ </g>
+</g></svg>
