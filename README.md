@@ -1,110 +1,85 @@
+<div align="center">
 
+<img src="assets/hero.svg" alt="Osama Heykal — software engineer" width="100%"/>
 
-<h1 align="center">hey there 👋</h1>
+</div>
 
-###
+## THE SHORT VERSION
 
-<h3 align="left">👩‍💻  About Me</h3>
+I'm Osama, a full-stack developer from Egypt. I work across **TypeScript** and **C#**, with a backend-first instinct: understand the domain, make the data behave, and build systems that stay dependable when things get messy.
 
-###
+Most recently, I've been building with **NestJS, React, ASP.NET Core, PostgreSQL, and Kotlin**.
 
-<h4 align="left">I'm Osama Heykal from Egypt<br><br>- 🔭 I'm a Full-Stack developer — TypeScript (NestJS, Next.js, React) × C# (ASP.NET Core, Angular)<br>- 🚀 I shipped CoolEdu, a tutoring marketplace, solo to production — credit ledger with optimistic locking, bilingual English/Arabic<br>- 🧱 I like the unglamorous backend parts: outboxes, idempotent consumers, queues, locking<br>- 📚 I'm currently reading <i>Designing Data-Intensive Applications</i> and <i>Fundamentals of Software Architecture</i><br>- ⚡ In my free time I like to read books, watch films, and write novels.</h4>
+[LinkedIn](https://www.linkedin.com/in/1heykal) · [Email](mailto:oneheykal@gmail.com) · [GitHub](https://github.com/1heykal)
 
-###
+---
+
+## SELECTED WORK
+
+<img src="assets/projects.svg" alt="Selected projects: Hush, Ledger, and PATH" width="100%"/>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**01 — Hush**
+
+A local-first Android companion for focus sessions, app blocking, sleep tracking, and daily reading. No account, ads, analytics, or internet permission.
+
+`Kotlin` `Jetpack Compose`
+
+[View project →](https://github.com/1heykal/hush)
+
+</td>
+<td width="33%" valign="top">
+
+**02 — Ledger**
+
+A .NET ledger exploring reliable asynchronous processing: transactional outbox, idempotency, concurrency control, retries, and dead-letter queues.
+
+`C#` `PostgreSQL` `RabbitMQ`
+
+[View project →](https://github.com/1heykal/ledger)
+
+</td>
+<td width="33%" valign="top">
+
+**03 — PATH**
+
+A full-stack team task platform with organization-scoped workspaces, authentication, role-based access, and automated tests.
+
+`ASP.NET Core` `Angular` `PostgreSQL`
+
+[Live demo →](https://1path.vercel.app) · [Source →](https://github.com/1heykal/PATH)
+
+</td>
+</tr>
+</table>
+
+---
+
+## WHAT I REACH FOR
+
+| Layer | Tools |
+|:--|:--|
+| **Backend** | C#, ASP.NET Core, TypeScript, NestJS, Node.js |
+| **Frontend** | Angular, React, Next.js |
+| **Data** | PostgreSQL, SQL Server, Entity Framework Core |
+| **Infrastructure** | Docker, RabbitMQ, GitHub Actions |
+| **Android** | Kotlin, Jetpack Compose |
+
+## NOTES FROM THE WORKBENCH
+
+I enjoy the parts of software that are easy to overlook until they fail: transaction boundaries, idempotent consumers, concurrency, queues, data modelling, and the trade-offs behind an architecture.
+
+Away from the editor: books, films, and the occasional attempt to keep a reading habit alive.
+
+---
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/1heykal" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="mailto:oneheykal@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
+
+**BUILDING THINGS THAT HOLD TOGETHER.**
+
+[LinkedIn](https://www.linkedin.com/in/1heykal) · [Email](mailto:oneheykal@gmail.com)
+
 </div>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="40" alt="dotnetcore logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="40" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/angular/DD0031" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" height="40" alt="rabbitmq logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="kotlin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-</div>
-
-###
-
-<h3 align="left">🚀  Selected work</h3>
-
-###
-
-<div align="center">
-  <a href="https://github.com/1heykal/hush">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=1heykal&repo=hush&theme=dracula&hide_border=false" alt="hush repo card" />
-  </a>
-  <a href="https://github.com/1heykal/PATH">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=1heykal&repo=PATH&theme=dracula&hide_border=false" alt="PATH repo card" />
-  </a>
-  <br/>
-  <a href="https://github.com/1heykal/ledger">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=1heykal&repo=ledger&theme=dracula&hide_border=false" alt="ledger repo card" />
-  </a>
-  <a href="https://github.com/1heykal/Pencil">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=1heykal&repo=Pencil&theme=dracula&hide_border=false" alt="Pencil repo card" />
-  </a>
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=1heykal&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=1heykal&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<div align="center">
-</div>
-
-###
-
-<div align="center">
-</div>
-
-###
