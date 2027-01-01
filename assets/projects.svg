@@ -1,23 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Selected work: Hush, Ledger, PATH">
-<defs><pattern id="g2" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.7" fill="#141210" opacity="0.14"/></pattern>
-<pattern id="ht2" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.5" fill="#D9381E"/></pattern></defs>
-<rect width="1200" height="400" fill="#F2EAD9"/><rect width="1200" height="400" fill="url(#g2)"/>
-<rect x="0" y="0" width="1200" height="10" fill="#D9381E"/>
-<text x="36" y="62" font-family="'Courier New', Courier, monospace" font-size="16" font-weight="bold" letter-spacing="4" fill="#D9381E">SELECTED WORK</text>
-<text x="1164" y="62" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="16" letter-spacing="3" fill="#1C1A17">THREE THINGS, MADE PROPERLY</text>
-<rect x="36" y="80" width="1128" height="4" fill="#141210"/>
-<text x="36" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="104" fill="none" stroke="#D9381E" stroke-width="2.5">01</text>
-<text x="154" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="58" letter-spacing="-1" fill="#141210" textLength="228" lengthAdjust="spacingAndGlyphs">HUSH</text>
-<rect x="36" y="216" width="64" height="8" fill="#D9381E"/>
-<g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1C1A17"><text x="36" y="258">Local-first Android focus</text><text x="36" y="286">companion. No account,</text><text x="36" y="314">no ads, no internet.</text></g>
-<text x="36" y="356" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" letter-spacing="2" fill="#141210">KOTLIN · COMPOSE</text><rect x="396" y="104" width="2" height="262" fill="#141210" opacity="0.35"/>
-<text x="420" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="104" fill="none" stroke="#D9381E" stroke-width="2.5">02</text>
-<text x="538" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="58" letter-spacing="-1" fill="#141210" textLength="228" lengthAdjust="spacingAndGlyphs">LEDGER</text>
-<rect x="420" y="216" width="64" height="8" fill="#D9381E"/>
-<g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1C1A17"><text x="420" y="258">.NET ledger: outbox,</text><text x="420" y="286">idempotency, concurrency,</text><text x="420" y="314">reliable events.</text></g>
-<text x="420" y="356" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" letter-spacing="2" fill="#141210">C# · POSTGRES · RABBITMQ</text><rect x="780" y="104" width="2" height="262" fill="#141210" opacity="0.35"/>
-<text x="804" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="104" fill="none" stroke="#D9381E" stroke-width="2.5">03</text>
-<text x="922" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="58" letter-spacing="-1" fill="#141210" textLength="228" lengthAdjust="spacingAndGlyphs">PATH</text>
-<rect x="804" y="216" width="64" height="8" fill="#D9381E"/>
-<g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1C1A17"><text x="804" y="258">Team task platform,</text><text x="804" y="286">org-scoped workspaces,</text><text x="804" y="314">auth + role-based access.</text></g>
-<text x="804" y="356" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" letter-spacing="2" fill="#141210">ASP.NET CORE · ANGULAR</text><rect x="1050" y="330" width="114" height="56" fill="url(#ht2)" opacity="0.55"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" width="1200" height="510">
+<rect width="1200" height="510" fill="#F1E8D5"/>
+<text x="24" y="45" font-family="Arial Black,Arial" font-size="36" font-weight="900" fill="#141210">SELECTED WORK</text>
+<line x1="330" y1="35" x2="980" y2="35" stroke="#141210" stroke-width="2"/>
+<text x="1000" y="45" font-family="Arial" font-size="20" fill="#141210">2024 — 2027</text>
+<g><rect x="24" y="70" width="372" height="410" fill="#F1E8D5" stroke="#141210" stroke-width="2"/>
+<rect x="24" y="70" width="372" height="150" fill="#E7DCC4" stroke="#141210" stroke-width="2"/><rect x="150" y="85" width="95" height="150" rx="14" fill="#141210" transform="rotate(-12 197 160)"/><circle cx="310" cy="145" r="62" fill="none" stroke="#141210" stroke-width="10"/>
+<text x="42" y="135" font-family="Arial Black,Arial" font-size="58" font-weight="900" fill="#C1271B">01</text>
+<text x="44" y="285" font-family="Arial Black,Arial" font-size="54" font-weight="900" fill="#141210">HUSH</text>
+<text x="46" y="318" font-family="Georgia,serif" font-style="italic" font-size="23" fill="#141210">A little more room to think.</text><text x="46" y="352" font-family="Georgia,serif" font-size="18" fill="#141210">An Android companion for focus,</text><text x="46" y="377" font-family="Georgia,serif" font-size="18" fill="#141210">app blocking, sleep tracking,</text><text x="46" y="402" font-family="Georgia,serif" font-size="18" fill="#141210">and daily reading.</text>
+<line x1="24" y1="435" x2="396" y2="435" stroke="#141210"/>
+<text x="42" y="465" font-family="Arial" font-size="14" letter-spacing="1" fill="#141210">KOTLIN / JETPACK COMPOSE / ANDROID</text>
+<text x="359" y="468" font-family="Arial" font-size="22" fill="#141210">↗</text></g>
+<g><rect x="414" y="70" width="372" height="410" fill="#F1E8D5" stroke="#141210" stroke-width="2"/>
+<rect x="414" y="70" width="372" height="150" fill="#E7DCC4" stroke="#141210" stroke-width="2"/><ellipse cx="600" cy="105" rx="78" ry="20" fill="#141210"/><ellipse cx="600" cy="133" rx="78" ry="20" fill="#141210"/><ellipse cx="600" cy="161" rx="78" ry="20" fill="#141210"/><ellipse cx="600" cy="189" rx="78" ry="20" fill="#141210"/><circle cx="600" cy="145" r="85" fill="none" stroke="#141210"/>
+<text x="432" y="135" font-family="Arial Black,Arial" font-size="58" font-weight="900" fill="#C1271B">02</text>
+<text x="434" y="285" font-family="Arial Black,Arial" font-size="54" font-weight="900" fill="#141210">LEDGER</text>
+<text x="436" y="318" font-family="Georgia,serif" font-style="italic" font-size="23" fill="#141210">Trust the process.</text><text x="436" y="352" font-family="Georgia,serif" font-size="18" fill="#141210">Reliable event processing,</text><text x="436" y="377" font-family="Georgia,serif" font-size="18" fill="#141210">transactional outbox, concurrency,</text><text x="436" y="402" font-family="Georgia,serif" font-size="18" fill="#141210">and idempotency.</text>
+<line x1="414" y1="435" x2="786" y2="435" stroke="#141210"/>
+<text x="432" y="465" font-family="Arial" font-size="14" letter-spacing="1" fill="#141210">C# / .NET / POSTGRESQL / RABBITMQ</text>
+<text x="749" y="468" font-family="Arial" font-size="22" fill="#141210">↗</text></g>
+<g><rect x="804" y="70" width="372" height="410" fill="#F1E8D5" stroke="#141210" stroke-width="2"/>
+<rect x="804" y="70" width="372" height="150" fill="#E7DCC4" stroke="#141210" stroke-width="2"/><polygon points="850,220 1010,85 1140,220" fill="#141210"/><rect x="900" y="150" width="180" height="70" fill="#F1E8D5"/>
+<text x="822" y="135" font-family="Arial Black,Arial" font-size="58" font-weight="900" fill="#C1271B">03</text>
+<text x="824" y="285" font-family="Arial Black,Arial" font-size="54" font-weight="900" fill="#141210">PATH</text>
+<text x="826" y="318" font-family="Georgia,serif" font-style="italic" font-size="23" fill="#141210">Making teamwork work.</text><text x="826" y="352" font-family="Georgia,serif" font-size="18" fill="#141210">A team collaboration platform</text><text x="826" y="377" font-family="Georgia,serif" font-size="18" fill="#141210">with workspaces, permissions,</text><text x="826" y="402" font-family="Georgia,serif" font-size="18" fill="#141210">and more.</text>
+<line x1="804" y1="435" x2="1176" y2="435" stroke="#141210"/>
+<text x="822" y="465" font-family="Arial" font-size="14" letter-spacing="1" fill="#141210">ASP.NET CORE / ANGULAR / POSTGRESQL</text>
+<text x="1139" y="468" font-family="Arial" font-size="22" fill="#141210">↗</text></g>
+</svg>
